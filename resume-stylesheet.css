@@ -459,7 +459,7 @@ body {
 }
 
 body {
-    font: 13.34pxHelvetica;
+    font: 13.34px Helvetica;
     -webkit-font-smoothing: subpixel-antialiased;
     line-height: 1.4;
     padding: 3px;
@@ -527,7 +527,7 @@ h2 {
 
 h3 {
     font-size: 18px;
-    color: #333
+    color: #333;
     -webkit-margin-before: 0.01em;
     -webkit-margin-after: 0.01em;
 }
@@ -1153,4 +1153,9 @@ sub {
 
 .author {
     display: none
+}
+
+/* Page margins for WeasyPrint PDF output */
+@page {
+    margin: 1cm 2cm 2cm 2cm;
 }
