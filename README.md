@@ -8,7 +8,7 @@ The inspiration for this project came from my need to look for a job, my need to
 
 I modified the CSS for my taste, and noticed that some of the documentation needed to be updated.
 
-Since Sonya's post is nearly five years old, there have been many changes to the command line utilities that she used, so I've updated this README to reflect those changes.
+The command line tools Sonya used have changed a lot since her post, and wkhtmltopdf is no longer maintained, so this README uses pandoc and WeasyPrint instead.
 
 ![Alt](https://repobeats.axiom.co/api/embed/1d65836e7d1159ac062987b1a2bde2526d8470fc.svg "Repobeats analytics image")
 
@@ -24,9 +24,9 @@ The big difference between Sonya's workflow is that if you want, you can convert
 
 I also don't feel like supporting/using Microsoft Word, so I'm not even trying to output to .docx.
 
-# Updated instructions for a Mac .. or 2021
+# Updated instructions for a Mac .. in 2027
 
-A lot has changed since Sonya wrote her blog post and shared her workflow, so here are some updates on how to get started and building/updating your own resume.
+Here's how to get started building and updating your own resume with pandoc and WeasyPrint.
 
 # Pre-Requisites
 
